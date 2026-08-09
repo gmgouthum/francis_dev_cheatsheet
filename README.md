@@ -9,14 +9,13 @@ A collection of useful \*\*DevOps commands, notes, and hands-on labs\*\* for qui
 \## Contents
 
 
+- 🐳 [Docker Cheat Sheet](./Docker/Docker%20Cheat%20Sheet.pdf)
 
-\* 🐳 \[Docker Cheat Sheet](./Docker/Docker Cheat Sheet.pdf)
+- 🐳 [Docker Notes Sheet](./Docker/Docker%20Notes%20Sheet)
 
-\* 🐳 \[Docker Notes Sheet](./Docker/Docker Notes Sheet)
+- 🏗️ [Terraform Cheat Sheet](./Terraform/Terraform%20Cheat%20Sheet.pdf)
 
-\* 🏗️ \[Terraform Cheat Sheet](./Terraform/Terraform Cheat Sheet.pdf)
-
-\* ☁️ \[Terraform on AWS Lab](./Terraform/Terraform-AWS-Hands-On-Labs.pdf)
+- ☁️ [Terraform on AWS Lab](./Terraform/Terraform-AWS-Hands-On-Labs.pdf)
 
 
 
