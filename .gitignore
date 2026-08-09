@@ -17,3 +17,6 @@
 !*.svg
 !*.tif
 !*.tiff
+
+# Allow README.md
+!*README.md
